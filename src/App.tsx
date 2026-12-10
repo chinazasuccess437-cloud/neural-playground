@@ -1,4 +1,5 @@
-import KnowledgePanel from "./KnowledgePanel";\nimport{useMemo,useState}from"react";import{BrainCircuit,Play,RefreshCw,SlidersHorizontal,Activity}from"lucide-react";
+import KnowledgePanel from "./KnowledgePanel";
+import{useMemo,useState}from"react";import{BrainCircuit,Play,RefreshCw,SlidersHorizontal,Activity}from"lucide-react";
 type Net={w1:number[][];b1:number[];w2:number[];b2:number};
 const sigmoid=(x:number)=>1/(1+Math.exp(-Math.max(-30,Math.min(30,x))));
 function init():Net{return{w1:[[.8,-.6],[-.4,.9],[.6,.7],[-.8,-.5]],b1:[0,0,0,0],w2:[.4,-.3,.5,-.2],b2:0};}
