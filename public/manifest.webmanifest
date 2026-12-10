@@ -1,0 +1,29 @@
+{
+  "id": "/",
+  "name": "Neural Playground",
+  "short_name": "Neural Lab",
+  "description": "Neural Playground workspace",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "any",
+  "background_color": "#0d1420",
+  "theme_color": "#34d399",
+  "icons": [
+    {
+      "src": "/icons/neural.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": [
+    "productivity",
+    "education",
+    "developer"
+  ]
+}
